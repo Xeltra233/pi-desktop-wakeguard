@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "local.pi-desktop-wakeguard",
+  "name": "WakeGuard",
+  "version": "1.0.0",
+  "description": "按需检查模型接口状态，不发送认证信息。",
+  "main": "main.js",
+  "engines": {
+    "piDesktop": ">=0.25.1"
+  },
+  "activationEvents": [
+    "onStartup"
+  ],
+  "permissions": [
+    "agent.extension"
+  ],
+  "contributes": {
+    "agentExtensions": [
+      "extension.ts"
+    ]
+  }
+}
